@@ -126,7 +126,7 @@ p{margin:0 0 1em}
   content:"";position:absolute;left:69px;top:.5em;width:11px;height:11px;border-radius:50%;
   background:var(--paper);border:2px solid var(--rust);box-sizing:content-box;
 }
-.timeline b{font-family:var(--serif);font-size:1.02rem;color:var(--rust);display:block}
+.timeline b{font-family:var(--serif);font-size:1.02rem;color:var(--rust);display:block;padding-right:16px}
 .timeline p{margin:0;font-size:.96rem;color:var(--ink-soft);padding-top:.1em}
 
 /* партнёры */
