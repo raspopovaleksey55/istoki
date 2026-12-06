@@ -1,5 +1,12 @@
 # Подключение домена istoki55.ru к сайту «Истоков» (GitHub Pages)
 
+> **СТАТУС 06.12.2026: домен подключён и работает.**
+> `https://istoki55.ru` — 200, `https://www.istoki55.ru` — 200 (редирект на apex), `http://` — 301 на https,
+> старая ссылка `raspopovaleksey55.github.io/istoki/` — 301 на `https://istoki55.ru/`.
+> В GitHub Pages: custom domain `istoki55.ru`, Enforce HTTPS включён, статус `built`.
+> Инструкция ниже оставлена как запись порядка действий — на случай второго домена.
+
+
 Куплен в reg.ru. Сайт живёт в репозитории `raspopovaleksey55/istoki` на GitHub Pages.
 Сейчас домен **не разрешается вообще** — проверено 06.12.2026: `nslookup istoki55.ru 8.8.8.8`
 даёт «Non-existent domain», A-записей нет ни у домена, ни у `www`. Значит зона либо ещё не
