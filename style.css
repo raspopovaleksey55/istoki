@@ -120,14 +120,14 @@ p{margin:0 0 1em}
 
 /* таймлайн */
 .timeline{list-style:none;margin:1.4em 0 0;padding:0;position:relative}
-.timeline::before{content:"";position:absolute;left:74px;top:6px;bottom:6px;width:2px;background:var(--line)}
-.timeline li{display:grid;grid-template-columns:74px 1fr;gap:22px;padding:0 0 20px}
-.timeline b{font-family:var(--serif);font-size:1.02rem;color:var(--rust);position:relative}
-.timeline b::after{
-  content:"";position:absolute;right:-26px;top:.42em;width:11px;height:11px;border-radius:50%;
-  background:var(--paper);border:2px solid var(--rust);
+.timeline::before{content:"";position:absolute;left:76px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.timeline li{position:relative;display:grid;grid-template-columns:76px 1fr;gap:40px;padding:0 0 22px}
+.timeline li::before{
+  content:"";position:absolute;left:69px;top:.5em;width:11px;height:11px;border-radius:50%;
+  background:var(--paper);border:2px solid var(--rust);box-sizing:content-box;
 }
-.timeline p{margin:0;font-size:.96rem;color:var(--ink-soft);padding-top:.15em}
+.timeline b{font-family:var(--serif);font-size:1.02rem;color:var(--rust);display:block}
+.timeline p{margin:0;font-size:.96rem;color:var(--ink-soft);padding-top:.1em}
 
 /* партнёры */
 .partners{list-style:none;margin:1.3em 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
@@ -163,12 +163,18 @@ p{margin:0 0 1em}
 @media (max-width:520px){
   body{font-size:16px}
   .facts{grid-template-columns:1fr}
-  .timeline::before{left:60px}
-  .timeline li{grid-template-columns:60px 1fr;gap:16px}
-  .timeline b::after{right:-22px}
+  .timeline::before{left:64px}
+  .timeline li{grid-template-columns:64px 1fr;gap:26px}
+  .timeline li::before{left:57px}
   .contact-line{flex-direction:column;gap:2px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *{transition:none!important;animation:none!important}
 }
+
+/* галерея фото */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:1.6em 0 0}
+.gallery figure{margin:0;border-radius:12px;overflow:hidden;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16)}
+.gallery img{display:block;width:100%;height:190px;object-fit:cover}
+.gallery figcaption{padding:9px 12px;font-size:.8rem;color:#a9a293}
